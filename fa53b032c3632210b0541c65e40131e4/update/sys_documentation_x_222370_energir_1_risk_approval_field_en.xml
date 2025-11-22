@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="approval_field" label="Journal field" language="en" table="x_222370_energir_1_risk">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>approval_field</element>
+            <help/>
+            <hint/>
+            <label>Journal field</label>
+            <language>en</language>
+            <name>x_222370_energir_1_risk</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-27 13:38:10</sys_created_on>
+            <sys_mod_count>7</sys_mod_count>
+            <sys_name>Journal field</sys_name>
+            <sys_package display_value="Energir_Compliance_Risk_custom" source="x_222370_energir_1">fa53b032c3632210b0541c65e40131e4</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+            <sys_update_name>sys_documentation_x_222370_energir_1_risk_approval_field_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-27 13:42:57</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

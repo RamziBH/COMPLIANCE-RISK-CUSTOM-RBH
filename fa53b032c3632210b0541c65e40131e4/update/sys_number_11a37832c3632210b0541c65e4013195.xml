@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_222370_energir_1_risk">x_222370_energir_1_risk</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>RISK</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:18:40</sys_created_on>
+        <sys_id>11a37832c3632210b0541c65e4013195</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>RISK</sys_name>
+        <sys_package display_value="Energir_Compliance_Risk_custom" source="x_222370_energir_1">fa53b032c3632210b0541c65e40131e4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name>sys_number_11a37832c3632210b0541c65e4013195</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:18:40</sys_updated_on>
+    </sys_number>
+</record_update>

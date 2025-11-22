@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0da37832c3632210b0541c65e401317b" label="Risk" max_length="40" name="x_222370_energir_1_risk" type="collection">
+        <element label="Entity" max_length="32" name="entity" reference="sn_grc_profile" type="reference"/>
+        <element label="Name" max_length="100" name="name" type="string"/>
+        <element label="Journal field" max_length="4000" name="approval_field" type="journal"/>
+        <element choice="1" default="open" label="State" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="WorkinProgress" sequence="1" value="WorkinProgress"/>
+                <element inactive_on_update="false" label="Closed Complete" sequence="2" value="Closed Complete"/>
+                <element inactive_on_update="false" label="Open" sequence="0" value="Open"/>
+                <element inactive_on_update="false" label="Closed Incomplete" sequence="3" value="Closed Incomplete"/>
+            </choice>
+        </element>
+        <element label="Assignment group" max_length="32" name="assignment_group" reference="sys_user_group" type="reference"/>
+        <element label="Description" max_length="40" name="description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element choice="1" label="Approval" max_length="40" name="approval" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Not Yet Requested" sequence="0" value="Not Yet Requested"/>
+                <element inactive_on_update="false" label="Requested" sequence="1" value="Requested"/>
+                <element inactive_on_update="false" label="Approved" sequence="2" value="Approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="3" value="Rejected"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="assignment_group"/>
+        </index>
+        <index name="index3">
+            <element name="entity"/>
+        </index>
+    </element>
+</database>

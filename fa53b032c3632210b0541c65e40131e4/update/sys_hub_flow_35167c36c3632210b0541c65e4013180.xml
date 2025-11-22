@@ -1,0 +1,1035 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1292000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>irm_risk_and_compliance_approval</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Risk Record","reference":"x_222370_energir_1_risk","reference_display":"Risk","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"466d0df7-2484-487a-a2e2-04063b511c5b":["record"],"91d564cd-7410-416a-880f-e1b07cc16091":["record"],"14546724-3923-4177-a9d9-6f04efc790b3":["record"],"317246ef-99ed-4cef-a546-30abe34d8e77":["record"]},"attributes":{"":""}},{"name":"{{static.b85d44954a3623120004689b2d5dd60a}}","label":"CAB Approval","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"91d564cd-7410-416a-880f-e1b07cc16091":["approval_conditions"]}},{"name":"91d564cd-7410-416a-880f-e1b07cc16091.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"55b06039-e43b-4498-93df-cc727675e384":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.name","label":"Trigger - Record Created➛Risk Record➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_222370_energir_1_risk","column_name":"name","usedInstances":{"b0631e45-e211-49d5-9dda-32c67f845a68":["name"]}},{"name":"Created_1.current.description","label":"Trigger - Record Created➛Risk Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_222370_energir_1_risk","column_name":"description","usedInstances":{"b0631e45-e211-49d5-9dda-32c67f845a68":["description"]}},{"name":"Created_1.current.entity","label":"Trigger - Record Created➛Risk Record➛Entity","reference":"sn_grc_profile","reference_display":"Entity","type":"reference","base_type":"reference","parent_table_name":"x_222370_energir_1_risk","column_name":"entity","usedInstances":{"b0631e45-e211-49d5-9dda-32c67f845a68":["profile"]}}]</label_cache>
+        <master_snapshot>39a778f6c3632210b0541c65e4013108</master_snapshot>
+        <master_snapshot_digest/>
+        <name>IRM RISK AND COMPLIANCE APPROVAL</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>a50b307ec3632210b0541c65e401317e</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:29:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>35167c36c3632210b0541c65e4013180</sys_id>
+        <sys_mod_count>42</sys_mod_count>
+        <sys_name>IRM RISK AND COMPLIANCE APPROVAL</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Energir_Compliance_Risk_custom" source="x_222370_energir_1">fa53b032c3632210b0541c65e40131e4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name>sys_hub_flow_35167c36c3632210b0541c65e4013180</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:56</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-08-27 06:50:56">f90b307ec3632210b0541c65e40131f6</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=35167c36c3632210b0541c65e4013180"/>
+    <sys_variable_value action="delete_multiple" query="document_key=35167c36c3632210b0541c65e4013180"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_222370_energir_1_risk">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:50:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a50b307ec3632210b0541c65e401317e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:55</sys_updated_on>
+        <table>x_222370_energir_1_risk</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>35167c36c3632210b0541c65e4013180</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:50:55</sys_created_on>
+        <sys_id>6d0b307ec3632210b0541c65e401317e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:55</sys_updated_on>
+        <trigger display_value="">a50b307ec3632210b0541c65e401317e</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=35167c36c3632210b0541c65e4013180^sys_idNOT IN6d0b307ec3632210b0541c65e401317e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=35167c36c3632210b0541c65e4013180"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=35167c36c3632210b0541c65e4013180^sys_idNOT INb5167c36c3632210b0541c65e4013182"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>35167c36c3632210b0541c65e4013180</id>
+        <name>IRM RISK AND COMPLIANCE APPROVAL</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:29:21</sys_created_on>
+        <sys_id>b5167c36c3632210b0541c65e4013182</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:29:21</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=b5167c36c3632210b0541c65e4013182"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=35167c36c3632210b0541c65e4013180^sys_idNOT IN8b16fc36c3632210b0541c65e401310b,f616bc36c3632210b0541c65e40131b5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</model>
+        <model_id>35167c36c3632210b0541c65e4013180</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_35167c36c3632210b0541c65e4013180</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:29:26</sys_created_on>
+        <sys_id>8b16fc36c3632210b0541c65e401310b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:36:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8b16fc36c3632210b0541c65e401310b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</model>
+        <model_id>35167c36c3632210b0541c65e4013180</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_35167c36c3632210b0541c65e4013180</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:29:26</sys_created_on>
+        <sys_id>f616bc36c3632210b0541c65e40131b5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:36:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f616bc36c3632210b0541c65e40131b5"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=35167c36c3632210b0541c65e4013180"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=35167c36c3632210b0541c65e4013180"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=35167c36c3632210b0541c65e4013180^sys_idNOT INbe16bc36c3632210b0541c65e401317d"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:29:25</sys_created_on>
+        <sys_id>be16bc36c3632210b0541c65e401317d</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:43:16</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLZACuthxnLdtkkUDbDeo420fglSgpKFNLE26FKWsu8i/l9TFliXKsWNl6zwFIumZM4dnLszDd5uiEKh9aU9RSME+swmTIBii09US1LLUywFDC723QCxGkouVfSlFCmc2FnwxhcWSIqkOY0QTtchFDMK+dM/sDNEU7lfJbawsqd/nZkqbdrmtvr8Fnuf5IycABmJGROAGgiRf1YmYJMr26s/y4KRYjeaExgKYffnweGYvkVBmpXb5vbFFtN8IR2jsgRP5ru95juNdDNzw3A9dL/YROI4y2OSggVMaqNgECd8ksBjidfwtlgSg+I7R1frEXJFcMLJA3xLyr7J+4ehzGBT2CIq99WdQ0lAsR3NOIrhbSsJZsVLgLDY5TRfsc4FfEwgYpVRWBKqVNFH2YKkhaxAlInw/50+TyuFHwvLoyk3KI0TXX0hKQcJUQqIJx4Qq6oOCm4SnIkc/ubm6m1wHf32YXv12MwkmN/fTye3V9Obafs7jCv5JtcUCYYklKMJ5Xt/6RwJUX2DJeBIJspQfIkmySmvPZxv9XnEWk5yTloajaivZ1nAV+y4RO06njKOax0rKf9/80ZZtsXiYas/PEYoBdag2xDXV1iM3QJMGEurR7dJvubKPgAeO8z9JuCxFr1XwE2IyCSQPUBwHNZZUwivDOkQeA73e+FPrZDZToidsmcrkRUkXsT2/qGCRMvWDYH0fbR3ntK35+0QSheZB5WDFTQkYfyotTlJmcWZFqVCkSEvdq1VZt3JUWgv4doFmJbP4HihEsiYG/CWpf/1OkoSwWQ392nm+0vZOV3UIVUk9xuljn0ncJj1rxNNI5oMz2XUxDgF7zkjnsev4IXadkTNEOPYdJ/JqmdwG04lSNiTxJhl9WD4nuRjpHrffpLgE79SzYS/tZtvCr0jQEinLxlU/0NyeoHkaWqP8+QfVv7Usi+XrxoS0I7SeOz+KM6R+EVcx7tPZ96iAmPInVVlfUf0wFzATPGVxswppmxZRf7dO9FT3QhR93e12c8L6qby2n0+tBm5or4SL2KqH6udjNxzDABxV9HxV78LheBxGyMN4dD4Cz21Uvw0MI7Z3UfVeuPbMpJuuCmhUbmYS/AG17wiArTp4MMDjK2ApTGP9K/beR6V7mgMLFFQRUF3LWgVvRkkM1V6/2d5ynW3y+9iMxxfjaOiORtFIvVpUxuMBhMgdeEM0Hp37F8NGxreg7IIpDcz8kLdMskpyIB3V4EuxdVpP87eUbQJS6nZ0eJfOz6PCQa1f6iux8oLChaXptG43B617UN0vf8321rW5nLf6tXL9q1rfcq2nu8+c/WKA0+frianxfh9qOqCc2jjREEm2zfrRTyoYXAzH2DeXGDw2lZgNmG6YJz9e7CmFrFNUpjlj39TLjBncORi8IpkaMqlPDDtGmr5IcXsnxXs7Uvyjx6gqFzvfka8B+45aWD5XvL6PcQYBx8Y6TbBV/osQYitcWXIOikyqJmXlytJ+++wcxcjbamRq2Sonlv56lKa5GfY1t9SGJX5I4G/TqBpS6PcFDPEIDYd+xzw8br6ATYBewHvybetgiWQmxe3sXYfZbdo0dq9aBm0rYs++1GvU5uZ0XNTG9vRS1Mc3nl3vdwOKE20pj/8B+pVTJjwfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=35167c36c3632210b0541c65e4013180^sys_idNOT IN070734b6c3632210b0541c65e40131d8,2e97b4f6c3632210b0541c65e4013123,4b3778b6c3632210b0541c65e40131b4,74367076c3632210b0541c65e4013108,a247f8b6c3632210b0541c65e401318c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:33:32</sys_created_on>
+        <sys_id>070734b6c3632210b0541c65e40131d8</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:51:11</sys_updated_on>
+        <ui_id>466d0df7-2484-487a-a2e2-04063b511c5b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXW/aMBT9K8jPKMoHZS1vEwhpUtdOtGIPXWU58Q1YdZzMdigM8d93kziB0Q5RqQ+rtLz5ftjnnJzzsCWCkxEZAPeDq2CYREEUhb4fXg6CeBjFQcgjBhCQPlEsA5zUkOSa43nFZFkVttuxBmaB08BLSq1B2d0O+1yYQrLN3I1hJVkKybFPRg+PfVIwjTda0GS0PWqdC0myGCSOzlpMxxjtpqjOPE/KDHFR0Rav3ebEdXpfJtjBpQpO4PcJrC0oDggkZdJAn2RMcWZzvSEjq0ssIGl+q+Smm1gKZRuiGVsb8QtfHvjVXArILHEidEfqBGrK6YRZdoc3J7bUnV65SMA0mnBIWSnt+LDWDNwWVuSqWbEslu12LstM3TSKkO6Cg/9RGgQBRcWzQt7QSu+W+fOsBTkVqpbEUZR5wmR3YtZqEZe2grMlIKHWOGNFIdSCFjpfiXoZoWTeQuLBS2X+jG8asVAeSyrcHqrKvCnWJ3V5zrSoSHzFa3B51ydmY8aSGbOnghrSn2WFpCHmKNBahVoCWjuhWk60KOxnfGoFDviu70zvhycdBntD1V43B6Y3Fh3/o/T9iH/P9ZNQ33S+0GDMS+OfGn1bIs7A2yZiKkBy8woBlwgLGWK0QBtCf4bi3jV7c9fscvFuwQiGfv39j8e/G4/44pTdkqu9uw7u3EdkTcMwjD75FBTohdA0oFqYp5cBmTXVt2XhDHBtFu7rn/462DYOx7Xrw93eTdNwMbh4txRcfiT/OxofPgB/s/3jb7HBwikMCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=070734b6c3632210b0541c65e40131d8"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:35:58</sys_created_on>
+        <sys_id>2e97b4f6c3632210b0541c65e4013123</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:51:11</sys_updated_on>
+        <ui_id>317246ef-99ed-4cef-a546-30abe34d8e77</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXWvbMBT9K0HPxvgjzdq8lYRAoWshLX3pipCt60RMlj1JTpOF/Pdd27KTpV2XQh9WmN90P6Rzjs953BLByZgMgQfhRThK4zCOoyCIzodhMoqTMOIxAwiJRxTLASc1pIXmeF4xWdWF7XaigVngNPTTSmtQdrfDPhemlGzz4Mawki6F5Ngn48cnj5RM440WNBlvj1qnQpIsAYmj8w7TMUa7KeszL9IqR1xUdMVrtzl1ncHVFDu4VMMJA4/A2oLigEAyJg14JGeKM1voDRlbXWEBSfNbJTf9xFIo2xLN2dqIn/jyMKjnMkBmqROhP1InUFvOpsyyO7w5tZXu9SpECqbVhEPGKmknh7V24La0olDtimWJ7LYLWeXqplWE9Bcc/I/KIAgoa5418pZWdrcsnucdyJlQjSSOoixSJvsTs1aLpLI1nC0BCY3GOStLoRa01MVKNMsIJfcXEg9+JotnfNOIhfJZWuP2UVXmz7A+bcoPTIuaxFe8Bpd3HjEbM5HMmD0V1JD+qGokLTFHgTYqNBLQxgn1cqpFaS/xqRU44DvPmT6I3nQY7A3VeN0cmN5YdPy3KghiPpGFAT64UsiylGjol97/y/T7cnEC6i4XMwGSm1douFxYQAwIjba0fo/GvWsOHlyzT8eHxSMcBc33PyT/bkiSs7fsll7s3XVw5z4oaxpFUfwloKBAL4SmIdXCfH+ZkXlbfV8WTgDXZeG++emvg+3icFy7Ptwd3LQNF4OzD0vB+Wfyv6Px6QPwJ9s//QJAExEdEgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2e97b4f6c3632210b0541c65e4013123"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>55b06039-e43b-4498-93df-cc727675e384</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:34:22</sys_created_on>
+        <sys_id>4b3778b6c3632210b0541c65e40131b4</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:51:11</sys_updated_on>
+        <ui_id>14546724-3923-4177-a9d9-6f04efc790b3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXWvbMBT9K0HPxvgjzdq8lYTAoGshLXnpipGl61RMlj1JTpOF/Pdd27KTpV1IoQ8rzG+6H9I5x+c8bongZEyGwIPwKhyxOIzjKAiiy2GYjuI0jHhMAULiEUVzwEkNrNAczysqq7qw3U40UAs8CX1WaQ3K7nbY58KUkm4Wbgwr7FlIjn0yfnzySEk13mhBk/H2qHUuJElTkDg67zAdY7Sbsj7zglU54kpEV7xxm1PXGXydYgeXajhh4BFYW1AcEEhGpQGP5FRxagu9IWOrKywgaX6n5KafeBbKtkRzujbiF748DOq5DJAZcyL0x8QJ1JazKbX0Hm9mttK9XoVgYFpNOGS0knZyWGsH7korCtWuWJrKbruQVa5uW0VIf8HB/6gMgoCy5lkjb2ll98/Fy7wDOROqkcRRlAWjsj9Ra7VIK1vD2RKQ0Gic07IUapmUuliJZhmh5P5S4sHPZPGCbxqxVD5lNW4fVaX+DOvTprygWtQkvuE1uLzziNmYiaTG7KmghsnPqkbSEnMUkkaFRoKkcUK9zLQo7TU+tQIHfOc50wfRSYfB3lCN182B6Y1Fx3+vgiDmE1kY4INJkZcS7fza+Sdn35eJMxB3mZgJkNy8QcFlwgJiQGBJS+nPWDy45mDhmn0yPiwa4Shovv8B+XcDkl6cshu72rvr4M59SNZJFEXxlyABBXopdBImWpgfrxMyb6vvy8IZ4LosPDQ//W2wXRyOazeHu4PbtuFicPFhKbj8TP53ND59AP5m+6ffAivxDg4JAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4b3778b6c3632210b0541c65e40131b4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:29:50</sys_created_on>
+        <sys_id>74367076c3632210b0541c65e4013108</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:51:11</sys_updated_on>
+        <ui_id>91d564cd-7410-416a-880f-e1b07cc16091</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/bNhT9KwafHY/6tJy3IEaGDlsLOGlf4kCgSCpmJ0suKbXxDP/3XYnUR+3ElRcHSIa8GOC9l+Th4TkmqdsNEgydI+76jgc/49jBlm3hgPtBQCeY0MD3PddBQ5SSJYdKslrJ7DtJQsmJylJIQKMoMxdVhg8yOZD8K6f5IF8INZBC/T2AMibUKiHrL/2q6UIkTPIUnd/eDdGKSJg95xKdb3ZSfeEnJOJJMy9JBrMa/5MLy9erMqFyKdJ70/7TDHNdBzPJSlj2EPGHnKeMA56YJIoP0ZKkjOSZXDcRGJp9SpM2sBBpDqOhsvhBiX9gPsvHZWHMYYmU62TTDA2LOhxPSU4ASUHzQppSusgE5UqTw3hMiiS/7MZ0wadVLmCRVZecREndO0uKZfpRM4KaAepNg0ihAARflSstoZt1xNeL7MesRnkl0ooUk0wySpKmRXKgLiryEs8GFeJmh2Ud2eOZJ3wJM4ZL2CeIhOVmiWoWAL0c3SfQGMVJ9gPQKXGfjggtVziCHSCjK4hPq/AXIkW53L9gGOhcTvc5Fd8K/qHUkW9H/gQH7IzFODpzA8c7I5TjM+5bHveYTz3LQdshUmt1mRClWqJgh8JvRblMTZshKNQcl12oFKv8AkB954aL7dC4D1uxzScTG0cWxg7GgUdx4PDIGftjh7DgEZHGgiesY746sW+0TuY4U/VAtWeqKwPrKbjGUlUzrIp+tlXVf/BRJ05urQDjt+QtmPw51noZxxyvfk3BLyxAD4qNdw6gr1kh0wMOaBJP+KDJH+eGHgBrN/yhEe6aYRf4f/GC8+6F/78XxsEhqVHcSkpyCsLomGCzuYTNzzkLrREtJNCUb7f7Xjha/T0g1eqf1Zh2MRq9s4wW1V4ItiP4qckMPkxbxePDite66CN4x36X+6uUO/UOaSuetFJiBZAE6u4Kfo409jk6n6M0S/kcDeeorApLbVVhqACETaKKbTbbrY4UkpgBrE6z7c3IWlWVii44KxId/SkSVuI38VP4rQcntd+mBR9MNSn7NNVPmBqn5kXsnTXXpqAa6bcb0T1zvJOdOe5bOnGe+7J5uQdL2FzpwWHwR/ECLxL3oP54R2zNtYpmKRPlCtT+NwE1q5746iJd/3672agcLEZHUeAx1514LnF827FsuJG4fjCJbOYx5mOy3d49+d3gOSMeZ8UeVDRHHzhI/YoaY8n2c4Pp1LVj+5HCJI0V3VMdhm/s9vc6vXh620X04DWLttrSbLZGewht23bGOOQpl/dChlZYfkrb989MR4/zQA9ctQduDLAdnEb1VfOxx07VbeexYx158Gj5P6r2d62/Gq3f/QuaGL8gdBYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=74367076c3632210b0541c65e4013108"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>55b06039-e43b-4498-93df-cc727675e384</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:34:36</sys_created_on>
+        <sys_id>a247f8b6c3632210b0541c65e401318c</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:51:11</sys_updated_on>
+        <ui_id>b0631e45-e211-49d5-9dda-32c67f845a68</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUy27bMBD8lYBnQZCs1Eh8Kxz41CZAUviSpsJKXNlEKUolKSeqoX/vUqQcI437AHpoDNgAZx+cGe76fs8EZws2TzF5d5nOyyzNslmSzC7O02KeFemMZ4B4ziKmoEbKtFBIzMdDxHYgOwcalWthvo4/BHNhWgn9OkRvPVpuheQaFVvcP0SsBU09LGq22L8I/SkjCQVKSv3kKJ1gaPv2VezDce3ZtQ80mjs+ScTwyaLiSEQqkAYjVoPiYBvds4XVHQEagd8o2R8ytkJZashc7pMR3+nai8TlVUjKSvSxwzEPJnm4ugILd9S5tJ0OqeW2ESUa7wnHCjppl8eYT7hprWiULxllhupGdrW69pawQ4PpTQjpDJHA1ul0zIOM6m7bPN5OLFdCjZaEoGxKkIcTWKtF0VnHZ89QYk2N8hraVqhN3upmJ8Zi4lLHG0mHuJLNI11qxEbFUDriMdkK8YrwqxFegxZOxUdqQ8VDxExvlhKMedZCJubfOsfEKwsacm+DKym1aO17umCHge4QTaPOMbk8OVhp8TxI43SbozF3+OcuSTK+3y9pACzyPI3LTpNXNnbRYfhC6sbbSdvp3KMkKiGrKiF/0Zq+wvbD8PNu/Q+U/nKxf+//tNgrgZKbVx5k2mqsyQuLuX+gF5sdgmfrEAzbnf6r7U7nyfh5Qzvuxb35FT/6Nz+x7A8/AG0FQS/ZBgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a247f8b6c3632210b0541c65e401318c"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=35167c36c3632210b0541c65e4013180"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=35167c36c3632210b0541c65e4013180^sys_idNOT IN309774f6c3632210b0541c65e40131a7,fa27f4b6c3632210b0541c65e40131ed"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f1a738f6c3632210b0541c65e40131cb</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>55b06039-e43b-4498-93df-cc727675e384</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:35:51</sys_created_on>
+        <sys_id>309774f6c3632210b0541c65e40131a7</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:53</sys_updated_on>
+        <ui_id>2d44fbb7-de2e-4e2d-aa11-856a18f5b30c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7da738f6c3632210b0541c65e40131c8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:34:04</sys_created_on>
+        <sys_id>fa27f4b6c3632210b0541c65e40131ed</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:53</sys_updated_on>
+        <ui_id>55b06039-e43b-4498-93df-cc727675e384</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UwW7bMAz9lcFnx5Di2E1yCzYUGLCtwFr0shUGLcmJMNnyJLlpFuTfR1l2GjQpNgw97mY9iuR71KP3ke5c2zl7p1fWynUTLb89xJFsPIbf+6iBWkTLiOmGSyd1U/RAHD2C6nxg1bZGP3qES9sq2N2fBdhGKm7EULsFgxWcMNFy/yLkdq0oFJRCYf6tM7JZY7rkeKoIVHTBKEuneTolZDqf0TJPSzrlKQhI8d6Y+H6k+u5Tj8SvavD9ELdjJ224p0VJHIknJxousHUFyoo4qqHh4LTZHREjgN806hnYyMZhuchffrLyF9aeZpm/WAnUyEQIHo/FMLEAs42WTNy0nmBAHJRqyGFadXXzJejwsxYVdMqNs0aks1hPtJ60ZzFQqm43evt1bHgtm17gEFSagTqewOEYys4J6x9GKFFjoaKGtsXhFP4tZZ+MXOpkrfCQVEpvsan3TQLME09wRpBcI/6hh+/BSK/iM5bB5ECzBCtZ0XsMyzmDEg79WIqfnScUBA5SijANvGCZka1bYR90VWB9iM8NeuLN/X5BeZbPGJ9czSiZzGgOk/mcVBNBS3LFGM3JgibQOxVUYR04cTh87whJeUDRAWfOfquyb7EXC8iqjJLs8l7M8kt7cWEjXl+G6R+WwT/fX+4CIeT/Mpwug7RFMPWgrW/+z7vw4I0fOtjgGy6YtEjkzmMfx3+6D+zQAJKdQlttfngJz9jhN3ngBmcdBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=35167c36c3632210b0541c65e4013180"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=35167c36c3632210b0541c65e4013180"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_35167c36c3632210b0541c65e4013180</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:29:26</sys_created_on>
+        <sys_id>4316fc36c3632210b0541c65e4013109</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Energir_Compliance_Risk_custom" source="x_222370_energir_1">fa53b032c3632210b0541c65e40131e4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:29:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_35167c36c3632210b0541c65e4013180</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:29:26</sys_created_on>
+        <sys_id>4f16fc36c3632210b0541c65e401310f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Energir_Compliance_Risk_custom" source="x_222370_energir_1">fa53b032c3632210b0541c65e40131e4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:29:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_35167c36c3632210b0541c65e4013180"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_35167c36c3632210b0541c65e4013180"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>irm_risk_and_compliance_approval</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Risk Record","reference":"x_222370_energir_1_risk","reference_display":"Risk","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"466d0df7-2484-487a-a2e2-04063b511c5b":["record"],"91d564cd-7410-416a-880f-e1b07cc16091":["record"],"14546724-3923-4177-a9d9-6f04efc790b3":["record"],"317246ef-99ed-4cef-a546-30abe34d8e77":["record"]},"attributes":{"":""}},{"name":"{{static.b85d44954a3623120004689b2d5dd60a}}","label":"CAB Approval","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"91d564cd-7410-416a-880f-e1b07cc16091":["approval_conditions"]}},{"name":"91d564cd-7410-416a-880f-e1b07cc16091.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"55b06039-e43b-4498-93df-cc727675e384":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.name","label":"Trigger - Record Created➛Risk Record➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_222370_energir_1_risk","column_name":"name","usedInstances":{"b0631e45-e211-49d5-9dda-32c67f845a68":["name"]}},{"name":"Created_1.current.description","label":"Trigger - Record Created➛Risk Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_222370_energir_1_risk","column_name":"description","usedInstances":{"b0631e45-e211-49d5-9dda-32c67f845a68":["description"]}},{"name":"Created_1.current.entity","label":"Trigger - Record Created➛Risk Record➛Entity","reference":"sn_grc_profile","reference_display":"Entity","type":"reference","base_type":"reference","parent_table_name":"x_222370_energir_1_risk","column_name":"entity","usedInstances":{"b0631e45-e211-49d5-9dda-32c67f845a68":["profile"]}}]</label_cache>
+        <master>true</master>
+        <name>IRM RISK AND COMPLIANCE APPROVAL</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="IRM RISK AND COMPLIANCE APPROVAL">35167c36c3632210b0541c65e4013180</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>39a778f6c3632210b0541c65e4013108</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:54</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=39a778f6c3632210b0541c65e4013108"/>
+    <sys_variable_value action="delete_multiple" query="document_key=39a778f6c3632210b0541c65e4013108"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=39a778f6c3632210b0541c65e4013108"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=39a778f6c3632210b0541c65e4013108^sys_idNOT INb9a778f6c3632210b0541c65e4013109"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>39a778f6c3632210b0541c65e4013108</id>
+        <name>IRM RISK AND COMPLIANCE APPROVAL</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:11</sys_created_on>
+        <sys_id>b9a778f6c3632210b0541c65e4013109</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:36:11</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=b9a778f6c3632210b0541c65e4013109"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=39a778f6c3632210b0541c65e4013108^sys_idNOT IN79a778f6c3632210b0541c65e401310a,c6a778f6c3632210b0541c65e4013118"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</model>
+        <model_id>39a778f6c3632210b0541c65e4013108</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_39a778f6c3632210b0541c65e4013108</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:11</sys_created_on>
+        <sys_id>79a778f6c3632210b0541c65e401310a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:54</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=79a778f6c3632210b0541c65e401310a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</model>
+        <model_id>39a778f6c3632210b0541c65e4013108</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_39a778f6c3632210b0541c65e4013108</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:11</sys_created_on>
+        <sys_id>c6a778f6c3632210b0541c65e4013118</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:54</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c6a778f6c3632210b0541c65e4013118"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=39a778f6c3632210b0541c65e4013108"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=39a778f6c3632210b0541c65e4013108"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=39a778f6c3632210b0541c65e4013108^sys_idNOT IN8ea778f6c3632210b0541c65e4013142"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_id>8ea778f6c3632210b0541c65e4013142</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:43:18</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLZACuthxnLdtkkUDbDeo420fglSgpKFNLE26FKWsu8i/l9TFliXKsWNl6zwFIumZM4dnLszDd5uiEKh9aU9RSME+swmTIBii09US1LLUywFDC723QCxGkouVfSlFCmc2FnwxhcWSIqkOY0QTtchFDMK+dM/sDNEU7lfJbawsqd/nZkqbdrmtvr8Fnuf5IycABmJGROAGgiRf1YmYJMr26s/y4KRYjeaExgKYffnweGYvkVBmpXb5vbFFtN8IR2jsgRP5ru95juNdDNzw3A9dL/YROI4y2OSggVMaqNgECd8ksBjidfwtlgSg+I7R1frEXJFcMLJA3xLyr7J+4ehzGBT2CIq99WdQ0lAsR3NOIrhbSsJZsVLgLDY5TRfsc4FfEwgYpVRWBKqVNFH2YKkhaxAlInw/50+TyuFHwvLoyk3KI0TXX0hKQcJUQqIJx4Qq6oOCm4SnIkc/ubm6m1wHf32YXv12MwkmN/fTye3V9Obafs7jCv5JtcUCYYklKMJ5Xt/6RwJUX2DJeBIJspQfIkmySmvPZxv9XnEWk5yTloajaivZ1nAV+y4RO06njKOax0rKf9/80ZZtsXiYas/PEYoBdag2xDXV1iM3QJMGEurR7dJvubKPgAeO8z9JuCxFr1XwE2IyCSQPUBwHNZZUwivDOkQeA73e+FPrZDZToidsmcrkRUkXsT2/qGCRMvWDYH0fbR3ntK35+0QSheZB5WDFTQkYfyotTlJmcWZFqVCkSEvdq1VZt3JUWgv4doFmJbP4HihEsiYG/CWpf/1OkoSwWQ392nm+0vZOV3UIVUk9xuljn0ncJj1rxNNI5oMz2XUxDgF7zkjnsev4IXadkTNEOPYdJ/JqmdwG04lSNiTxJhl9WD4nuRjpHrffpLgE79SzYS/tZtvCr0jQEinLxlU/0NyeoHkaWqP8+QfVv7Usi+XrxoS0I7SeOz+KM6R+EVcx7tPZ96iAmPInVVlfUf0wFzATPGVxswppmxZRf7dO9FT3QhR93e12c8L6qby2n0+tBm5or4SL2KqH6udjNxzDABxV9HxV78LheBxGyMN4dD4Cz21Uvw0MI7Z3UfVeuPbMpJuuCmhUbmYS/AG17wiArTp4MMDjK2ApTGP9K/beR6V7mgMLFFQRUF3LWgVvRkkM1V6/2d5ynW3y+9iMxxfjaOiORtFIvVpUxuMBhMgdeEM0Hp37F8NGxreg7IIpDcz8kLdMskpyIB3V4EuxdVpP87eUbQJS6nZ0eJfOz6PCQa1f6iux8oLChaXptG43B617UN0vf8321rW5nLf6tXL9q1rfcq2nu8+c/WKA0+frianxfh9qOqCc2jjREEm2zfrRTyoYXAzH2DeXGDw2lZgNmG6YJz9e7CmFrFNUpjlj39TLjBncORi8IpkaMqlPDDtGmr5IcXsnxXs7Uvyjx6gqFzvfka8B+45aWD5XvL6PcQYBx8Y6TbBV/osQYitcWXIOikyqJmXlytJ+++wcxcjbamRq2Sonlv56lKa5GfY1t9SGJX5I4G/TqBpS6PcFDPEIDYd+xzw8br6ATYBewHvybetgiWQmxe3sXYfZbdo0dq9aBm0rYs++1GvU5uZ0XNTG9vRS1Mc3nl3vdwOKE20pj/8B+pVTJjwfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=39a778f6c3632210b0541c65e4013108^sys_idNOT IN06a778f6c3632210b0541c65e4013140,0ea778f6c3632210b0541c65e401313f,42a778f6c3632210b0541c65e4013141,4aa778f6c3632210b0541c65e4013141,4ea778f6c3632210b0541c65e401313e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>55b06039-e43b-4498-93df-cc727675e384</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_id>06a778f6c3632210b0541c65e4013140</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:36:12</sys_updated_on>
+        <ui_id>14546724-3923-4177-a9d9-6f04efc790b3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXWvbMBT9K0HPxvgjzdq8lYTAoGshLXnpipGl61RMlj1JTpOF/Pdd27KTpV1IoQ8rzG+6H9I5x+c8bongZEyGwIPwKhyxOIzjKAiiy2GYjuI0jHhMAULiEUVzwEkNrNAczysqq7qw3U40UAs8CX1WaQ3K7nbY58KUkm4Wbgwr7FlIjn0yfnzySEk13mhBk/H2qHUuJElTkDg67zAdY7Sbsj7zglU54kpEV7xxm1PXGXydYgeXajhh4BFYW1AcEEhGpQGP5FRxagu9IWOrKywgaX6n5KafeBbKtkRzujbiF748DOq5DJAZcyL0x8QJ1JazKbX0Hm9mttK9XoVgYFpNOGS0knZyWGsH7korCtWuWJrKbruQVa5uW0VIf8HB/6gMgoCy5lkjb2ll98/Fy7wDOROqkcRRlAWjsj9Ra7VIK1vD2RKQ0Gic07IUapmUuliJZhmh5P5S4sHPZPGCbxqxVD5lNW4fVaX+DOvTprygWtQkvuE1uLzziNmYiaTG7KmghsnPqkbSEnMUkkaFRoKkcUK9zLQo7TU+tQIHfOc50wfRSYfB3lCN182B6Y1Fx3+vgiDmE1kY4INJkZcS7fza+Sdn35eJMxB3mZgJkNy8QcFlwgJiQGBJS+nPWDy45mDhmn0yPiwa4Shovv8B+XcDkl6cshu72rvr4M59SNZJFEXxlyABBXopdBImWpgfrxMyb6vvy8IZ4LosPDQ//W2wXRyOazeHu4PbtuFicPFhKbj8TP53ND59AP5m+6ffAivxDg4JAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=06a778f6c3632210b0541c65e4013140"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_id>0ea778f6c3632210b0541c65e401313f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:36:12</sys_updated_on>
+        <ui_id>466d0df7-2484-487a-a2e2-04063b511c5b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXW/aMBT9K8jPKMoHZS1vEwhpUtdOtGIPXWU58Q1YdZzMdigM8d93kziB0Q5RqQ+rtLz5ftjnnJzzsCWCkxEZAPeDq2CYREEUhb4fXg6CeBjFQcgjBhCQPlEsA5zUkOSa43nFZFkVttuxBmaB08BLSq1B2d0O+1yYQrLN3I1hJVkKybFPRg+PfVIwjTda0GS0PWqdC0myGCSOzlpMxxjtpqjOPE/KDHFR0Rav3ebEdXpfJtjBpQpO4PcJrC0oDggkZdJAn2RMcWZzvSEjq0ssIGl+q+Smm1gKZRuiGVsb8QtfHvjVXArILHEidEfqBGrK6YRZdoc3J7bUnV65SMA0mnBIWSnt+LDWDNwWVuSqWbEslu12LstM3TSKkO6Cg/9RGgQBRcWzQt7QSu+W+fOsBTkVqpbEUZR5wmR3YtZqEZe2grMlIKHWOGNFIdSCFjpfiXoZoWTeQuLBS2X+jG8asVAeSyrcHqrKvCnWJ3V5zrSoSHzFa3B51ydmY8aSGbOnghrSn2WFpCHmKNBahVoCWjuhWk60KOxnfGoFDviu70zvhycdBntD1V43B6Y3Fh3/o/T9iH/P9ZNQ33S+0GDMS+OfGn1bIs7A2yZiKkBy8woBlwgLGWK0QBtCf4bi3jV7c9fscvFuwQiGfv39j8e/G4/44pTdkqu9uw7u3EdkTcMwjD75FBTohdA0oFqYp5cBmTXVt2XhDHBtFu7rn/462DYOx7Xrw93eTdNwMbh4txRcfiT/OxofPgB/s/3jb7HBwikMCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0ea778f6c3632210b0541c65e401313f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>55b06039-e43b-4498-93df-cc727675e384</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_id>42a778f6c3632210b0541c65e4013141</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:36:12</sys_updated_on>
+        <ui_id>b0631e45-e211-49d5-9dda-32c67f845a68</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUy27bMBD8lYBnQZCs1Eh8Kxz41CZAUviSpsJKXNlEKUolKSeqoX/vUqQcI437AHpoDNgAZx+cGe76fs8EZws2TzF5d5nOyyzNslmSzC7O02KeFemMZ4B4ziKmoEbKtFBIzMdDxHYgOwcalWthvo4/BHNhWgn9OkRvPVpuheQaFVvcP0SsBU09LGq22L8I/SkjCQVKSv3kKJ1gaPv2VezDce3ZtQ80mjs+ScTwyaLiSEQqkAYjVoPiYBvds4XVHQEagd8o2R8ytkJZashc7pMR3+nai8TlVUjKSvSxwzEPJnm4ugILd9S5tJ0OqeW2ESUa7wnHCjppl8eYT7hprWiULxllhupGdrW69pawQ4PpTQjpDJHA1ul0zIOM6m7bPN5OLFdCjZaEoGxKkIcTWKtF0VnHZ89QYk2N8hraVqhN3upmJ8Zi4lLHG0mHuJLNI11qxEbFUDriMdkK8YrwqxFegxZOxUdqQ8VDxExvlhKMedZCJubfOsfEKwsacm+DKym1aO17umCHge4QTaPOMbk8OVhp8TxI43SbozF3+OcuSTK+3y9pACzyPI3LTpNXNnbRYfhC6sbbSdvp3KMkKiGrKiF/0Zq+wvbD8PNu/Q+U/nKxf+//tNgrgZKbVx5k2mqsyQuLuX+gF5sdgmfrEAzbnf6r7U7nyfh5Qzvuxb35FT/6Nz+x7A8/AG0FQS/ZBgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=42a778f6c3632210b0541c65e4013141"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_id>4aa778f6c3632210b0541c65e4013141</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:36:12</sys_updated_on>
+        <ui_id>317246ef-99ed-4cef-a546-30abe34d8e77</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXWvbMBT9K0HPxvgjzdq8lYRAoWshLX3pipCt60RMlj1JTpOF/Pdd27KTpV2XQh9WmN90P6Rzjs953BLByZgMgQfhRThK4zCOoyCIzodhMoqTMOIxAwiJRxTLASc1pIXmeF4xWdWF7XaigVngNPTTSmtQdrfDPhemlGzz4Mawki6F5Ngn48cnj5RM440WNBlvj1qnQpIsAYmj8w7TMUa7KeszL9IqR1xUdMVrtzl1ncHVFDu4VMMJA4/A2oLigEAyJg14JGeKM1voDRlbXWEBSfNbJTf9xFIo2xLN2dqIn/jyMKjnMkBmqROhP1InUFvOpsyyO7w5tZXu9SpECqbVhEPGKmknh7V24La0olDtimWJ7LYLWeXqplWE9Bcc/I/KIAgoa5418pZWdrcsnucdyJlQjSSOoixSJvsTs1aLpLI1nC0BCY3GOStLoRa01MVKNMsIJfcXEg9+JotnfNOIhfJZWuP2UVXmz7A+bcoPTIuaxFe8Bpd3HjEbM5HMmD0V1JD+qGokLTFHgTYqNBLQxgn1cqpFaS/xqRU44DvPmT6I3nQY7A3VeN0cmN5YdPy3KghiPpGFAT64UsiylGjol97/y/T7cnEC6i4XMwGSm1douFxYQAwIjba0fo/GvWsOHlyzT8eHxSMcBc33PyT/bkiSs7fsll7s3XVw5z4oaxpFUfwloKBAL4SmIdXCfH+ZkXlbfV8WTgDXZeG++emvg+3icFy7Ptwd3LQNF4OzD0vB+Wfyv6Px6QPwJ9s//QJAExEdEgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4aa778f6c3632210b0541c65e4013141"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_id>4ea778f6c3632210b0541c65e401313e</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:54</sys_updated_on>
+        <ui_id>91d564cd-7410-416a-880f-e1b07cc16091</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/bNhT9KwafHY/6tJy3IEaGDlsLOGlf4kCgSCpmJ0suKbXxDP/3XYnUR+3ElRcHSIa8GOC9l+Th4TkmqdsNEgydI+76jgc/49jBlm3hgPtBQCeY0MD3PddBQ5SSJYdKslrJ7DtJQsmJylJIQKMoMxdVhg8yOZD8K6f5IF8INZBC/T2AMibUKiHrL/2q6UIkTPIUnd/eDdGKSJg95xKdb3ZSfeEnJOJJMy9JBrMa/5MLy9erMqFyKdJ70/7TDHNdBzPJSlj2EPGHnKeMA56YJIoP0ZKkjOSZXDcRGJp9SpM2sBBpDqOhsvhBiX9gPsvHZWHMYYmU62TTDA2LOhxPSU4ASUHzQppSusgE5UqTw3hMiiS/7MZ0wadVLmCRVZecREndO0uKZfpRM4KaAepNg0ihAARflSstoZt1xNeL7MesRnkl0ooUk0wySpKmRXKgLiryEs8GFeJmh2Ud2eOZJ3wJM4ZL2CeIhOVmiWoWAL0c3SfQGMVJ9gPQKXGfjggtVziCHSCjK4hPq/AXIkW53L9gGOhcTvc5Fd8K/qHUkW9H/gQH7IzFODpzA8c7I5TjM+5bHveYTz3LQdshUmt1mRClWqJgh8JvRblMTZshKNQcl12oFKv8AkB954aL7dC4D1uxzScTG0cWxg7GgUdx4PDIGftjh7DgEZHGgiesY746sW+0TuY4U/VAtWeqKwPrKbjGUlUzrIp+tlXVf/BRJ05urQDjt+QtmPw51noZxxyvfk3BLyxAD4qNdw6gr1kh0wMOaBJP+KDJH+eGHgBrN/yhEe6aYRf4f/GC8+6F/78XxsEhqVHcSkpyCsLomGCzuYTNzzkLrREtJNCUb7f7Xjha/T0g1eqf1Zh2MRq9s4wW1V4ItiP4qckMPkxbxePDite66CN4x36X+6uUO/UOaSuetFJiBZAE6u4Kfo409jk6n6M0S/kcDeeorApLbVVhqACETaKKbTbbrY4UkpgBrE6z7c3IWlWVii44KxId/SkSVuI38VP4rQcntd+mBR9MNSn7NNVPmBqn5kXsnTXXpqAa6bcb0T1zvJOdOe5bOnGe+7J5uQdL2FzpwWHwR/ECLxL3oP54R2zNtYpmKRPlCtT+NwE1q5746iJd/3672agcLEZHUeAx1514LnF827FsuJG4fjCJbOYx5mOy3d49+d3gOSMeZ8UeVDRHHzhI/YoaY8n2c4Pp1LVj+5HCJI0V3VMdhm/s9vc6vXh620X04DWLttrSbLZGewht23bGOOQpl/dChlZYfkrb989MR4/zQA9ctQduDLAdnEb1VfOxx07VbeexYx158Gj5P6r2d62/Gq3f/QuaGL8gdBYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4ea778f6c3632210b0541c65e401313e"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=39a778f6c3632210b0541c65e4013108"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=39a778f6c3632210b0541c65e4013108^sys_idNOT IN0ea778f6c3632210b0541c65e401313d,8aa778f6c3632210b0541c65e401313c"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f1a738f6c3632210b0541c65e40131cb</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>55b06039-e43b-4498-93df-cc727675e384</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_id>0ea778f6c3632210b0541c65e401313d</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:54</sys_updated_on>
+        <ui_id>2d44fbb7-de2e-4e2d-aa11-856a18f5b30c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7da738f6c3632210b0541c65e40131c8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="IRM RISK AND COMPLIANCE APPROVAL">39a778f6c3632210b0541c65e4013108</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_id>8aa778f6c3632210b0541c65e401313c</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:54</sys_updated_on>
+        <ui_id>55b06039-e43b-4498-93df-cc727675e384</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K5OfQ+QkQIE3RFVpUrdKa9WXrYpubAesOXFmO6UM8d93HYcPFaatWh/3hs/1vT7n5B6xJbp1Tevsg55bK5c1mX19ioisPYa/t6SGSpAZYbrm0kld5x0QkWdQrS/Mm8boZ49waRsFm8ezAltJxY3oZzdgcIIThsy2r0qSY19JoUymLGFZOs5SStPJMCnGWZGkPAMBGQ5UUAiFVxd7Uh9uOyT6LVu3aTxunZH1sj/f9lPu96A23LNKaETEixM1F8inBGVFRCqoOThtNgfECOB3tToCK1k7HEf85Rcrf+KD6WjkL5YCJTIRiodj3hsW4PIaHCCVlrnW9FfZSksmbDCHixJa5RanWLhw13ipocVBofbdWrVV/Tk4Qg4D9t8HkdYiCdF4pZ56r6O8X+n1lz3LG1l3rvRFpRmowwkcele0zvPZEqFEhYPyCpoGHc3995ddM3Kp4qXCQ1wqvcZH/a7FwDzxGI2F+Abx6w5+BCO9ik84BpsDzQKsZHm3lzgObRJkFxG7sQsF1h5Forv5j9ZTDJJ7cXnwx7cwIxs3x5dxN4OOXXS+5icbvt1OEz4aDxkfXA0TOhgmYxhMJrQciKSgV4wlYzpNYuj2HVRuHTix231rKc14QHGRzvLxXmPflq4pjMpRQkeX0zUcX0rXhVy9MVLpHyLlv+dfJopS+j9S/xwpafMQhF5b9/g7JurJxye8efCaSYvUHjz2cf//4gsbXC7JTqG1Nt+9qCO2+wU/PUryqQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=39a778f6c3632210b0541c65e4013108"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=39a778f6c3632210b0541c65e4013108"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_39a778f6c3632210b0541c65e4013108</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_id>4aa778f6c3632210b0541c65e4013135</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Energir_Compliance_Risk_custom" source="x_222370_energir_1">fa53b032c3632210b0541c65e40131e4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:36:12</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_39a778f6c3632210b0541c65e4013108</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:11</sys_created_on>
+        <sys_id>8ea778f6c3632210b0541c65e4013115</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Energir_Compliance_Risk_custom" source="x_222370_energir_1">fa53b032c3632210b0541c65e40131e4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Energir_Compliance_Risk_custom">fa53b032c3632210b0541c65e40131e4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:36:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_39a778f6c3632210b0541c65e4013108"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_39a778f6c3632210b0541c65e4013108"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>35167c36c3632210b0541c65e4013180</sys_id>
+        <latest_snapshot>39a778f6c3632210b0541c65e4013108</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch0-07-15-2025_07-23-2025_1759.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=35167c36c3632210b0541c65e4013180^sys_idNOT INcea778f6c3632210b0541c65e4013159"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"cea778f6c3632210b0541c65e4013159","name":"plan","plan_signature":null}}</plan>
+        <plan_id>35167c36c3632210b0541c65e4013180</plan_id>
+        <snapshot>a51bb07ec3632210b0541c65e40131e6</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 13:36:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cea778f6c3632210b0541c65e4013159</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 13:50:55</sys_updated_on>
+        <trigger display_value="">a50b307ec3632210b0541c65e401317e</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=35167c36c3632210b0541c65e4013180"/>
+</record_update>
